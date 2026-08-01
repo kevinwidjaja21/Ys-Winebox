@@ -13,6 +13,10 @@ It uses GPTOKEYB2 for mouse control with the following scehme
 * Select + DPAD for mouse control on device with only left or without joystick
 * Select + R2 for left click
 
+## Screenshot
+
+<img width="2656" height="2665" alt="PXL_20260801_024609146 MP_edit" src="https://github.com/user-attachments/assets/5dac69e0-4bd3-42be-959f-455570638269" />
+
 ## Pre-requisite before installation
 
 1. Purchase the game via Steam or GOG. 
